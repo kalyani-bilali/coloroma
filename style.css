@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#parent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 25px;
+}
+#heading{
+    font-size: 50px;
+    background: linear-gradient(rgba(120, 0, 0, 0.6),orange,yellow);
+    color: transparent;
+    background-clip: text;
+}
+#area{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    font-size: 22px;
+    font-weight: 600px;
+    padding: 15px;
+    border-radius: 10px;
+}
+#download{
+    height: 42px;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: brown;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    width: fit-content;
+}
+#child4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    row-gap: 10px;
+    
+}
+#bgcolor, #textcolor, #bgimage, #font{
+    height: 200px;
+    width: 300px;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 10px;
+    }
+.btn{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+span{
+    font-size: 20px;
+    font-weight: 600px;
+    cursor: pointer;
+}
